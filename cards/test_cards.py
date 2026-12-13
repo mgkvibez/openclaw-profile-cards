@@ -2,6 +2,7 @@
 import unittest
 import xml.etree.ElementTree as ET
 
+import datetime as dt
 import os
 import tempfile
 
@@ -270,14 +271,24 @@ class HistoryArchiveTest(unittest.TestCase):
             entries = history.load(path)
             self.assertEqual(len(entries), 1)
             self.assertIn("langs", entries[0])
-            ago = history.days_ago(entries, 28)
-            self.assertIsNone(ago)            # snapshot is brand new
+            # days_ago answers against a reference date. Pin that reference to
+            # the snapshot's own date rather than the wall clock: the fixture
+            # carries a fixed fetched_at, so "brand new" silently stopped being
+            # true 28 days after that date and the test went red on its own.
+            snap_day = dt.date.fromisoformat(entries[0]["date"])
+            self.assertIsNone(history.days_ago(entries, 28, now=snap_day))
+            self.assertIsNone(history.days_ago(
+                entries, 28, now=snap_day + dt.timedelta(days=27)))
+            # ...and it must answer once the snapshot is old enough.
+            found = history.days_ago(
+                entries, 28, now=snap_day + dt.timedelta(days=28))
+            self.assertIsNotNone(found)
+            self.assertEqual(found["date"], entries[0]["date"])
 
     def test_days_ago_finds_oldest_match(self):
         entries = [{"date": "2026-09-01", "langs": {}},
                    {"date": "2026-09-10", "langs": {}}]
-        found = history.days_ago(entries, 28,
-                                 now=__import__("datetime").date(2026, 10, 16))
+        found = history.days_ago(entries, 28, now=dt.date(2026, 10, 16))
         self.assertEqual(found["date"], "2026-09-10")
 
 
