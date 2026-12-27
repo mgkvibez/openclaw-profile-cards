@@ -12,25 +12,25 @@
 <circle cx="26" cy="20" r="5" fill="#ff5f57"/><circle cx="44" cy="20" r="5" fill="#febc2e"/><circle cx="62" cy="20" r="5" fill="#28c840"/>
 <text x="18" y="62" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="normal">$ uptime --contributions --human</text>
 <text x="18" y="88" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="normal">longest run</text>
-<text x="150" y="88" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">111d</text>
-<text x="442" y="88" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">2026-09-07 → 2026-12-26</text>
+<text x="150" y="88" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">112d</text>
+<text x="442" y="88" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">2026-09-07 → 2026-12-27</text>
 <text x="18" y="118" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="normal">current run</text>
-<text x="150" y="118" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">111d</text>
+<text x="150" y="118" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">112d</text>
 <text x="442" y="118" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">live</text>
 <text x="18" y="148" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="normal">days up</text>
-<text x="150" y="148" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">127 / 371</text>
-<text x="442" y="148" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">34% coverage</text>
+<text x="150" y="148" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">128 / 365</text>
+<text x="442" y="148" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">35% coverage</text>
 <text x="18" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="normal">outages</text>
-<text x="150" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">244</text>
+<text x="150" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">237</text>
 <text x="442" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">empty days in window</text>
 <text x="18" y="206" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="start" font-weight="normal">runs</text>
-<rect x="221.42857142857142" y="212" width="4.571428571428571" height="10" rx="1" fill="#39d353"/>
-<rect x="252.28571428571428" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
-<rect x="254.57142857142856" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
-<rect x="261.42857142857144" y="212" width="6.857142857142857" height="10" rx="1" fill="#39d353"/>
-<rect x="283.1428571428571" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
-<rect x="285.4285714285714" y="212" width="2.2857142857142856" height="10" rx="1" fill="#39d353"/>
-<rect x="310.57142857142856" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
-<rect x="315.1428571428571" y="212" width="126.85714285714285" height="10" rx="1" fill="#39d353"/>
+<rect x="216.64109589041095" y="212" width="4.646575342465753" height="10" rx="1" fill="#39d353"/>
+<rect x="248.00547945205477" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
+<rect x="250.32876712328766" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
+<rect x="257.2986301369863" y="212" width="6.96986301369863" height="10" rx="1" fill="#39d353"/>
+<rect x="279.3698630136986" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
+<rect x="281.6931506849315" y="212" width="2.3232876712328765" height="10" rx="1" fill="#39d353"/>
+<rect x="307.2493150684931" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
+<rect x="311.8958904109589" y="212" width="130.1041095890411" height="10" rx="1" fill="#39d353"/>
 <text x="18" y="270" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="start" font-weight="normal">one year window · up = 1+ contribution that day · trailing empty days are the future</text>
 </svg>
