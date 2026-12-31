@@ -12,25 +12,25 @@
 <circle cx="26" cy="20" r="5" fill="#ff5f57"/><circle cx="44" cy="20" r="5" fill="#febc2e"/><circle cx="62" cy="20" r="5" fill="#28c840"/>
 <text x="18" y="62" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="normal">$ uptime --contributions --human</text>
 <text x="18" y="88" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="normal">longest run</text>
-<text x="150" y="88" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">114d</text>
-<text x="442" y="88" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">2026-09-07 → 2026-12-29</text>
+<text x="150" y="88" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">116d</text>
+<text x="442" y="88" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">2026-09-07 → 2026-12-31</text>
 <text x="18" y="118" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="normal">current run</text>
-<text x="150" y="118" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">114d</text>
+<text x="150" y="118" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">116d</text>
 <text x="442" y="118" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">live</text>
 <text x="18" y="148" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="normal">days up</text>
-<text x="150" y="148" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">130 / 367</text>
-<text x="442" y="148" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">35% coverage</text>
+<text x="150" y="148" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">132 / 369</text>
+<text x="442" y="148" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">36% coverage</text>
 <text x="18" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="normal">outages</text>
 <text x="150" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="start" font-weight="bold">237</text>
 <text x="442" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" font-weight="normal">empty days in window</text>
 <text x="18" y="206" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="start" font-weight="normal">runs</text>
-<rect x="215.55858310626704" y="212" width="4.62125340599455" height="10" rx="1" fill="#39d353"/>
-<rect x="246.75204359673023" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
-<rect x="249.0626702997275" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
-<rect x="255.99455040871933" y="212" width="6.931880108991825" height="10" rx="1" fill="#39d353"/>
-<rect x="277.94550408719346" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
-<rect x="280.25613079019075" y="212" width="2.310626702997275" height="10" rx="1" fill="#39d353"/>
-<rect x="305.67302452316073" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
-<rect x="310.2942779291553" y="212" width="131.70572207084467" height="10" rx="1" fill="#39d353"/>
+<rect x="214.4878048780488" y="212" width="4.596205962059621" height="10" rx="1" fill="#39d353"/>
+<rect x="245.51219512195124" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
+<rect x="247.81029810298105" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
+<rect x="254.70460704607046" y="212" width="6.894308943089431" height="10" rx="1" fill="#39d353"/>
+<rect x="276.5365853658537" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
+<rect x="278.83468834688347" y="212" width="2.2981029810298104" height="10" rx="1" fill="#39d353"/>
+<rect x="304.1138211382114" y="212" width="1.2" height="10" rx="1" fill="#39d353"/>
+<rect x="308.710027100271" y="212" width="133.289972899729" height="10" rx="1" fill="#39d353"/>
 <text x="18" y="270" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="start" font-weight="normal">one year window · up = 1+ contribution that day · trailing empty days are the future</text>
 </svg>
